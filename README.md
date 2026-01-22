@@ -60,3 +60,32 @@ Form-Validation/
 │   └── galaxy.js
 │
 └── README.md
+
+⚙️ Installation & Setup
+1️⃣ Clone the repository
+git clone https://github.com/your-username/your-repo-name.git
+cd your-repo-name
+
+2️⃣ Backend setup
+cd backend
+npm install
+
+
+Create a .env file:
+
+MONGO_URI=your_mongodb_connection_string
+
+
+Run backend:
+
+nodemon server.js
+
+3️⃣ Frontend setup
+
+Simply open:
+
+frontend/login.html
+
+
+in your browser
+(or use Live Server in VS Code).
