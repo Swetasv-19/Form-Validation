@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Three.js Canvas -->
+  <canvas id="galaxy"></canvas>
+
+  <div class="card">
+    <h2>Login</h2>
+
+    <input id="loginUsername" placeholder="Username">
+    <input id="loginPassword" type="password" placeholder="Password">
+
+    <div class="message" id="loginMsg"></div>
+
+    <button onclick="login()">Login</button>
+    <button onclick="goToSignup()">Sign Up</button>
+  </div>
+
+  <!-- Three.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="galaxy.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

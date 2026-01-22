@@ -1,0 +1,111 @@
+/* ================= GLOBAL RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= PAGE BASE ================= */
+body {
+  height: 100vh;
+  background: radial-gradient(circle at center, #0b001a, #000000);
+  overflow: hidden;
+  color: #ffffff;
+}
+
+/* ================= THREE.JS CANVAS ================= */
+#galaxy {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+}
+
+/* ================= GLASS CARD ================= */
+.card {
+  width: 360px;
+  padding: 32px;
+  border-radius: 18px;
+  background: rgba(10, 5, 30, 0.75); /* dark glass */
+  backdrop-filter: blur(16px);
+  box-shadow:
+    0 0 25px rgba(155, 93, 229, 0.4),
+    0 0 60px rgba(80, 40, 180, 0.35);
+  color: #ffffff;
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* ================= HEADINGS ================= */
+.card h2 {
+  margin-bottom: 18px;
+  font-size: 26px;
+  font-weight: 600;
+  color: #e0aaff;
+  text-shadow:
+    0 0 8px rgba(224, 170, 255, 0.7),
+    0 0 16px rgba(155, 93, 229, 0.6);
+}
+
+/* ================= INPUTS ================= */
+input,
+select {
+  width: 100%;
+  padding: 11px;
+  margin: 9px 0;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+/* ================= BUTTONS ================= */
+button {
+  width: 100%;
+  padding: 11px;
+  margin-top: 14px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #9b5de5, #4cc9f0);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.04);
+  box-shadow: 0 0 20px rgba(155, 93, 229, 0.9);
+}
+
+/* ================= MESSAGES ================= */
+.message {
+  margin: 12px 0;
+  min-height: 22px;
+  font-size: 14px;
+}
+
+.success {
+  color: #4cc9f0;
+  text-shadow: 0 0 8px rgba(76, 201, 240, 0.7);
+}
+
+.error {
+  color: #ff6b6b;
+  text-shadow: 0 0 6px rgba(255, 107, 107, 0.7);
+}
+
+.loading {
+  color: #f9c74f;
+  text-shadow: 0 0 6px rgba(249, 199, 79, 0.8);
+}

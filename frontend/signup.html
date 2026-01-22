@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="galaxy"></canvas>
+
+  <div class="card">
+    <h2>Sign Up</h2>
+
+    <input id="name" placeholder="Name">
+    <input id="username" placeholder="Username">
+    <input
+  type="email"
+  id="email"
+  placeholder="Email Address"
+  required
+/>
+
+    <input id="dob" type="date">
+    <input id="phone" placeholder="Phone">
+
+    <select id="gender">
+      <option value="">Gender</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+
+    <input id="password" type="password" placeholder="Password">
+    <input id="confirmPassword" type="password" placeholder="Confirm Password">
+
+    <div class="message" id="signupMsg"></div>
+
+    <button onclick="signup()">Register</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="galaxy.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
